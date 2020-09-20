@@ -15,6 +15,7 @@ using FastConsole;
 Out.Print("Hello, ");
 Out.Println("world!");
 ```
+...
 Or better:
 ```c#
 using static FastConsole.Out; // So we can directly access the static methods of the 'Out' class.
