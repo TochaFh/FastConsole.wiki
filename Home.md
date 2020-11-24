@@ -28,7 +28,7 @@ Print("General Kenobi!");
 ## Simple colored print
 ```c#
 using static FastConsole.Out;
-using static System.ConsoleColor; // So we ddon't need to type 'ConsoleColor.' before the color name
+using static FastConsole.FColor; // So we ddon't need to type 'FColor.' before the color name
 ...
 
 Println("This is red!", Red);
